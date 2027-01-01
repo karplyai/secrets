@@ -1,0 +1,4 @@
+node_modules
+test/flutter/.dart_tool/
+test/flutter/pubspec.lock
+test/flutter/build/

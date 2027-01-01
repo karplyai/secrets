@@ -1,0 +1,5 @@
+name: secrets_kit_test
+publish_to: none
+environment: { sdk: ^3.5.0 }
+dependencies: { flutter: { sdk: flutter } }
+dev_dependencies: { flutter_test: { sdk: flutter } }
